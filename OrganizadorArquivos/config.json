@@ -1,0 +1,28 @@
+{
+  "nomeDoServico": "File Organizer",
+  "pastaAlvo": "C:\\Users\\senna\\Downloads",
+  "intervaloMinutos": 800,
+  "caminhosPersonalizados": {
+    "Images": "C:\\Users\\senna\\OneDrive\\Pictures",
+    "Documents": "C:\\Users\\senna\\OneDrive\\Documents",
+    "Spreadsheets": "C:\\Users\\senna\\OneDrive\\Documents\\Planilhas",
+    "Presentations": "C:\\Users\\senna\\OneDrive\\Documents\\Apresentacoes",
+    "Videos": "C:\\Users\\senna\\Videos",
+    "Audio": "C:\\Users\\senna\\Music",
+    "Compressed": "C:\\Domus C\\ArquivosCompactados",
+    "Executables": "C:\\Domus C\\Programas Instalados",
+    "Codes": "C:\\Users\\senna\\Codes",
+    "3D Models": "C:\\Domus C",
+    "Ebooks": "C:\\Users\\senna\\OneDrive\\Documents\\Ebooks",
+    "Font": "C:\\Domus C\\Programas Instalados no pc\\Fontes",
+    "Torrents": "C:\\Users\\senna\\Torrents",
+    "Subtitles": "C:\\Users\\senna\\OneDrive\\Documents\\Legendas",
+    "Virtual Machine": "C:\\Users\\senna\\Virtual Machine",
+    "Database": "C:\\Users\\senna\\BancoDados",
+    "Other": "C:\\Domus C\\Outros"
+  },
+  "maxDegreeOfParallelism": 0,
+  "logDirectory": "C:\\Users\\senna\\AppData\\Local\\OrganizadorArquivos\\Logs",
+  "limparPastasVazias": false,
+  "verboseLogging": false
+}

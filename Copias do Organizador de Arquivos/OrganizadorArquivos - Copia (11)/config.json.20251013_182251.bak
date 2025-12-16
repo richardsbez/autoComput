@@ -1,0 +1,22 @@
+{
+  "nomeDoServico": "Organizador de Arquivos",
+  "pastaAlvo": "C:\\Users\\senna\\Downloads",
+  "intervaloMinutos": 5,
+  "maxDegreeOfParallelism": 0,
+  "logDirectory": "C:\\AutoComput\\OrganizadorArquivos\\Logs",
+  "configFilePath": "C:\\AutoComput\\OrganizadorArquivos\\config.json",
+  "limparPastasVazias": false,
+  "verboseLogging": false,
+  "caminhosPersonalizados": {
+    "Imagens": "C:\\Users\\senna\\OneDrive\\Pictures",
+    "Documentos": "C:\\Users\\senna\\OneDrive\\Documents",
+    "Videos": "C:\\Users\\senna\\Videos",
+    "Audios": "C:\\Users\\senna\\Music",
+    "Planilhas": "C:\\MeusArquivos\\Planilhas",
+    "Apresentações": "C:\\MeusArquivos\\Apresentacoes",
+    "Compactados": "C:\\Domus C\\ArquivosCompactados",
+    "Executaveis": "C:\\Domus C\\Programas Instalados no pc",
+    "Código": "C:\\Dev\\CodigoFonte",
+    "Outros": "C:\\Domus C\\Outros"
+  }
+}

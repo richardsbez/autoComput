@@ -1,0 +1,361 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\AutoComput\\OrganizadorArquivos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|c:\\autocomput\\organizadorarquivos\\organizadorcontrol\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|solutionrelative:organizadorcontrol\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|c:\\autocomput\\organizadorarquivos\\organizadorcontrol\\organizadorcontrol.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|solutionrelative:organizadorcontrol\\organizadorcontrol.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|c:\\autocomput\\organizadorarquivos\\organizadorcontrol\\organizadorcontrol.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|solutionrelative:organizadorcontrol\\organizadorcontrol.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\AutoComput\\OrganizadorArquivos\\config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\OrganizadorControl.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OrganizadorControl\\OrganizadorControl.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F5A0C8B-1879-4327-BC7E-C0DAB0B47868}|OrganizadorShared\\OrganizadorShared.csproj|c:\\autocomput\\organizadorarquivos\\organizadorshared\\organizadorshared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7F5A0C8B-1879-4327-BC7E-C0DAB0B47868}|OrganizadorShared\\OrganizadorShared.csproj|solutionrelative:organizadorshared\\organizadorshared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F5A0C8B-1879-4327-BC7E-C0DAB0B47868}|OrganizadorShared\\OrganizadorShared.csproj|c:\\autocomput\\organizadorarquivos\\organizadorshared\\utilities\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F5A0C8B-1879-4327-BC7E-C0DAB0B47868}|OrganizadorShared\\OrganizadorShared.csproj|solutionrelative:organizadorshared\\utilities\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F5A0C8B-1879-4327-BC7E-C0DAB0B47868}|OrganizadorShared\\OrganizadorShared.csproj|c:\\autocomput\\organizadorarquivos\\organizadorshared\\services\\configservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F5A0C8B-1879-4327-BC7E-C0DAB0B47868}|OrganizadorShared\\OrganizadorShared.csproj|solutionrelative:organizadorshared\\services\\configservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F5A0C8B-1879-4327-BC7E-C0DAB0B47868}|OrganizadorShared\\OrganizadorShared.csproj|c:\\autocomput\\organizadorarquivos\\organizadorshared\\models\\serviceconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F5A0C8B-1879-4327-BC7E-C0DAB0B47868}|OrganizadorShared\\OrganizadorShared.csproj|solutionrelative:organizadorshared\\models\\serviceconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F5A0C8B-1879-4327-BC7E-C0DAB0B47868}|OrganizadorShared\\OrganizadorShared.csproj|c:\\autocomput\\organizadorarquivos\\organizadorshared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F5A0C8B-1879-4327-BC7E-C0DAB0B47868}|OrganizadorShared\\OrganizadorShared.csproj|solutionrelative:organizadorshared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|c:\\autocomput\\organizadorarquivos\\organizadorcontrol\\app.manifest||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|solutionrelative:organizadorcontrol\\app.manifest||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|c:\\autocomput\\organizadorarquivos\\organizadorcontrol\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|solutionrelative:organizadorcontrol\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD514544-3B6B-46F4-91B9-7A26C6E35437}|OrganizadorService\\OrganizadorService.csproj|c:\\autocomput\\organizadorarquivos\\organizadorservice\\organizadorservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AD514544-3B6B-46F4-91B9-7A26C6E35437}|OrganizadorService\\OrganizadorService.csproj|solutionrelative:organizadorservice\\organizadorservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|c:\\autocomput\\organizadorarquivos\\organizadorcontrol\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|solutionrelative:organizadorcontrol\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD514544-3B6B-46F4-91B9-7A26C6E35437}|OrganizadorService\\OrganizadorService.csproj|c:\\autocomput\\organizadorarquivos\\organizadorservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD514544-3B6B-46F4-91B9-7A26C6E35437}|OrganizadorService\\OrganizadorService.csproj|solutionrelative:organizadorservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|c:\\autocomput\\organizadorarquivos\\organizadorcontrol\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|solutionrelative:organizadorcontrol\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|c:\\autocomput\\organizadorarquivos\\organizadorcontrol\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|solutionrelative:organizadorcontrol\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|c:\\autocomput\\organizadorarquivos\\organizadorcontrol\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{2B1E039B-BC0A-4F22-B1B7-5AA1E007E29E}|OrganizadorControl\\OrganizadorControl.csproj|solutionrelative:organizadorcontrol\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD514544-3B6B-46F4-91B9-7A26C6E35437}|OrganizadorService\\OrganizadorService.csproj|c:\\autocomput\\organizadorarquivos\\organizadorservice\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD514544-3B6B-46F4-91B9-7A26C6E35437}|OrganizadorService\\OrganizadorService.csproj|solutionrelative:organizadorservice\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD514544-3B6B-46F4-91B9-7A26C6E35437}|OrganizadorService\\OrganizadorService.csproj|c:\\autocomput\\organizadorarquivos\\organizadorservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD514544-3B6B-46F4-91B9-7A26C6E35437}|OrganizadorService\\OrganizadorService.csproj|solutionrelative:organizadorservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 200,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrganizadorControl",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\OrganizadorControl.csproj",
+              "RelativeDocumentMoniker": "OrganizadorControl\\OrganizadorControl.csproj",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\OrganizadorControl.csproj",
+              "RelativeToolTip": "OrganizadorControl\\OrganizadorControl.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T20:28:57.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrganizadorShared.csproj",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorShared\\OrganizadorShared.csproj",
+              "RelativeDocumentMoniker": "OrganizadorShared\\OrganizadorShared.csproj",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorShared\\OrganizadorShared.csproj",
+              "RelativeToolTip": "OrganizadorShared\\OrganizadorShared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-14T09:13:50.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoggerService.cs",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorShared\\Utilities\\LoggerService.cs",
+              "RelativeDocumentMoniker": "OrganizadorShared\\Utilities\\LoggerService.cs",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorShared\\Utilities\\LoggerService.cs",
+              "RelativeToolTip": "OrganizadorShared\\Utilities\\LoggerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T09:12:58.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConfigService.cs",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorShared\\Services\\ConfigService.cs",
+              "RelativeDocumentMoniker": "OrganizadorShared\\Services\\ConfigService.cs",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorShared\\Services\\ConfigService.cs",
+              "RelativeToolTip": "OrganizadorShared\\Services\\ConfigService.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T09:04:43.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServiceConfig.cs",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorShared\\Models\\ServiceConfig.cs",
+              "RelativeDocumentMoniker": "OrganizadorShared\\Models\\ServiceConfig.cs",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorShared\\Models\\ServiceConfig.cs",
+              "RelativeToolTip": "OrganizadorShared\\Models\\ServiceConfig.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAUwJsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:26:26.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorShared\\Class1.cs",
+              "RelativeDocumentMoniker": "OrganizadorShared\\Class1.cs",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorShared\\Class1.cs",
+              "RelativeToolTip": "OrganizadorShared\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:24:40.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "app.manifest",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\app.manifest",
+              "RelativeDocumentMoniker": "OrganizadorControl\\app.manifest",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\app.manifest",
+              "RelativeToolTip": "OrganizadorControl\\app.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2025-10-08T20:47:55.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\Form1.cs",
+              "RelativeDocumentMoniker": "OrganizadorControl\\Form1.cs",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\Form1.cs",
+              "RelativeToolTip": "OrganizadorControl\\Form1.cs",
+              "ViewState": "AgIAAIQBAAAAAAAAAAAwwNoBAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T21:44:00.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrganizadorService.csproj",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorService\\OrganizadorService.csproj",
+              "RelativeDocumentMoniker": "OrganizadorService\\OrganizadorService.csproj",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorService\\OrganizadorService.csproj",
+              "RelativeToolTip": "OrganizadorService\\OrganizadorService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-11T12:24:47.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "app.manifest",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\app.manifest",
+              "RelativeDocumentMoniker": "OrganizadorControl\\app.manifest",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\app.manifest",
+              "RelativeToolTip": "OrganizadorControl\\app.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2025-10-08T20:54:34.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "config.json",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\config.json",
+              "RelativeDocumentMoniker": "config.json",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\config.json",
+              "RelativeToolTip": "config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T21:42:59.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorService\\appsettings.json",
+              "RelativeDocumentMoniker": "OrganizadorService\\appsettings.json",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorService\\appsettings.json",
+              "RelativeToolTip": "OrganizadorService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T03:04:16.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "OrganizadorControl\\Form1.Designer.cs",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\Form1.Designer.cs",
+              "RelativeToolTip": "OrganizadorControl\\Form1.Designer.cs",
+              "ViewState": "AgIAAEgBAAAAAAAAAAAgwGsBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T22:25:57.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrganizadorControl.csproj.user",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\OrganizadorControl.csproj.user",
+              "RelativeDocumentMoniker": "OrganizadorControl\\OrganizadorControl.csproj.user",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\OrganizadorControl.csproj.user",
+              "RelativeToolTip": "OrganizadorControl\\OrganizadorControl.csproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2025-10-07T23:27:51.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\Program.cs",
+              "RelativeDocumentMoniker": "OrganizadorControl\\Program.cs",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\Program.cs",
+              "RelativeToolTip": "OrganizadorControl\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:02:59.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\Form1.resx",
+              "RelativeDocumentMoniker": "OrganizadorControl\\Form1.resx",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\Form1.resx",
+              "RelativeToolTip": "OrganizadorControl\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-07T23:26:10.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrganizadorControl.csproj",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\OrganizadorControl.csproj",
+              "RelativeDocumentMoniker": "OrganizadorControl\\OrganizadorControl.csproj",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\OrganizadorControl.csproj",
+              "RelativeToolTip": "OrganizadorControl\\OrganizadorControl.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T23:27:49.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorService\\Worker.cs",
+              "RelativeDocumentMoniker": "OrganizadorService\\Worker.cs",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorService\\Worker.cs",
+              "RelativeToolTip": "OrganizadorService\\Worker.cs",
+              "ViewState": "AgIAAMABAAAAAAAAAAAUwOEBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T20:41:51.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorService\\Program.cs",
+              "RelativeDocumentMoniker": "OrganizadorService\\Program.cs",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorService\\Program.cs",
+              "RelativeToolTip": "OrganizadorService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T20:41:46.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\Form1.cs",
+              "RelativeDocumentMoniker": "OrganizadorControl\\Form1.cs",
+              "ToolTip": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorControl\\Form1.cs [Projeto]",
+              "RelativeToolTip": "OrganizadorControl\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:46:12.15Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

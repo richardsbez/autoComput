@@ -1,0 +1,104 @@
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.Form1.resources
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.csproj.GenerateResource.cache
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.GeneratedMSBuildEditorConfig.editorconfig
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.AssemblyInfoInputs.cache
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.AssemblyInfo.cs
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.csproj.CoreCompileInputs.cache
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorControl.exe
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorControl.deps.json
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorControl.runtimeconfig.json
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorControl.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorControl.pdb
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\System.ServiceProcess.ServiceController.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.ServiceProcess.ServiceController.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.csproj.AssemblyReference.cache
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\Organiza.955E47EA.Up2Date
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\refint\OrganizadorControl.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.pdb
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.genruntimeconfig.cache
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\ref\OrganizadorControl.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.WindowsServices.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Console.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Debug.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorShared.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorShared.pdb
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorControl.exe
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorControl.deps.json
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorControl.runtimeconfig.json
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorControl.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorControl.pdb
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.WindowsServices.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Console.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Debug.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\System.ServiceProcess.ServiceController.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.ServiceProcess.ServiceController.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorShared.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\bin\Debug\net8.0-windows\OrganizadorShared.pdb
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.csproj.AssemblyReference.cache
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.Form1.resources
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.csproj.GenerateResource.cache
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.GeneratedMSBuildEditorConfig.editorconfig
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.AssemblyInfoInputs.cache
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.AssemblyInfo.cs
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.csproj.CoreCompileInputs.cache
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\Organiza.955E47EA.Up2Date
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\refint\OrganizadorControl.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.pdb
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\OrganizadorControl.genruntimeconfig.cache
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorControl\obj\Debug\net8.0-windows\ref\OrganizadorControl.dll

@@ -1,0 +1,128 @@
+[2025-10-08 03:22:51] [INFO ] 👁 Monitor de configuração ativado: C:\AutoComput\OrganizadorArquivos\config.json
+[2025-10-08 03:22:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:22:51] [INFO ] ⚙ CONFIGURAÇÃO CARREGADA
+[2025-10-08 03:22:51] [INFO ] 📂 Pasta Alvo: C:\Users\senna\Downloads
+[2025-10-08 03:22:51] [INFO ] ⏱ Intervalo: 5 minuto(s)
+[2025-10-08 03:22:51] [INFO ] 📋 Categorias Personalizadas: 10
+[2025-10-08 03:22:51] [INFO ]    • Imagens → C:\Users\senna\OneDrive\Pictures
+[2025-10-08 03:22:51] [INFO ]    • Documentos → C:\Users\senna\OneDrive\Documents
+[2025-10-08 03:22:51] [INFO ]    • Videos → C:\Users\senna\Videos
+[2025-10-08 03:22:51] [INFO ]    • Audios → C:\Users\senna\Music
+[2025-10-08 03:22:51] [INFO ]    • Planilhas → C:\MeusArquivos\Planilhas
+[2025-10-08 03:22:51] [INFO ]    • Apresentações → C:\MeusArquivos\Apresentacoes
+[2025-10-08 03:22:51] [INFO ]    • Compactados → C:\Domus C\ArquivosCompactados
+[2025-10-08 03:22:51] [INFO ]    • Executaveis → C:\Domus C\Programas Instalados no pc
+[2025-10-08 03:22:51] [INFO ]    • Código → C:\Dev\CodigoFonte
+[2025-10-08 03:22:51] [INFO ]    • Outros → C:\Domus C\Outros
+[2025-10-08 03:22:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:22:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:22:51] [INFO ] 🚀 SERVIÇO ORGANIZADOR DE ARQUIVOS INICIADO
+[2025-10-08 03:22:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:22:51] [INFO ] Application started. Press Ctrl+C to shut down.
+[2025-10-08 03:22:51] [INFO ] Hosting environment: Development
+[2025-10-08 03:22:51] [INFO ] Content root path: C:\AutoComput\OrganizadorArquivos\OrganizadorService
+[2025-10-08 03:22:54] [INFO ] 🔍 Executando primeira organização...
+[2025-10-08 03:22:54] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:22:54] [INFO ] 🔄 Iniciando organização: 08/10/2025 03:22:54
+[2025-10-08 03:22:54] [INFO ] 📁 Encontrados 12 arquivo(s) para processar
+[2025-10-08 03:22:54] [INFO ] ✓ 0827.mp4 → Videos
+[2025-10-08 03:22:54] [INFO ] ✓ 1.png → Imagens
+[2025-10-08 03:22:54] [INFO ] ✓ 1056653.jpg → Imagens
+[2025-10-08 03:22:54] [INFO ] ✓ 1371030.png → Imagens
+[2025-10-08 03:22:54] [INFO ] ✓ 1401485.png → Imagens
+[2025-10-08 03:22:54] [INFO ] ✓ 2.png → Imagens
+[2025-10-08 03:22:54] [INFO ] ✓ 3.png → Imagens
+[2025-10-08 03:22:54] [INFO ] ✓ 4.png → Imagens
+[2025-10-08 03:22:54] [INFO ] ✓ 4yk6yf7qhxsf1.png → Imagens
+[2025-10-08 03:22:54] [INFO ] ✓ a5f70db43b01ed295f8250bf8b4d7361.jpg → Imagens
+[2025-10-08 03:22:54] [INFO ] ✓ InstalarServico.ps1 → Outros
+[2025-10-08 03:22:55] [INFO ] ✓ oo7.mp4 → Videos
+[2025-10-08 03:22:55] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:22:55] [INFO ] ✓ Organização concluída em 0,36s
+[2025-10-08 03:22:55] [INFO ] 📊 Movidos: 12 | Ignorados: 0 | Erros: 0
+[2025-10-08 03:22:55] [INFO ] 📈 Por categoria:
+[2025-10-08 03:22:55] [INFO ]    • Imagens: 9 arquivo(s)
+[2025-10-08 03:22:55] [INFO ]    • Videos: 2 arquivo(s)
+[2025-10-08 03:22:55] [INFO ]    • Outros: 1 arquivo(s)
+[2025-10-08 03:22:55] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:27:54] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:27:54] [INFO ] 🔄 Iniciando organização: 08/10/2025 03:27:54
+[2025-10-08 03:27:54] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-08 03:28:53] [INFO ] 👁 Monitor de configuração ativado: C:\AutoComput\OrganizadorArquivos\config.json
+[2025-10-08 03:28:53] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:28:53] [INFO ] ⚙ CONFIGURAÇÃO CARREGADA
+[2025-10-08 03:28:53] [INFO ] 📂 Pasta Alvo: C:\Users\senna\Downloads
+[2025-10-08 03:28:53] [INFO ] ⏱ Intervalo: 5 minuto(s)
+[2025-10-08 03:28:53] [INFO ] 📋 Categorias Personalizadas: 10
+[2025-10-08 03:28:53] [INFO ]    • Imagens → C:\Users\senna\OneDrive\Pictures
+[2025-10-08 03:28:53] [INFO ]    • Documentos → C:\Users\senna\OneDrive\Documents
+[2025-10-08 03:28:53] [INFO ]    • Videos → C:\Users\senna\Videos
+[2025-10-08 03:28:53] [INFO ]    • Audios → C:\Users\senna\Music
+[2025-10-08 03:28:53] [INFO ]    • Planilhas → C:\MeusArquivos\Planilhas
+[2025-10-08 03:28:53] [INFO ]    • Apresentações → C:\MeusArquivos\Apresentacoes
+[2025-10-08 03:28:53] [INFO ]    • Compactados → C:\Domus C\ArquivosCompactados
+[2025-10-08 03:28:53] [INFO ]    • Executaveis → C:\Domus C\Programas Instalados no pc
+[2025-10-08 03:28:53] [INFO ]    • Código → C:\Dev\CodigoFonte
+[2025-10-08 03:28:53] [INFO ]    • Outros → C:\Domus C\Outros
+[2025-10-08 03:28:53] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:28:53] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:28:53] [INFO ] 🚀 SERVIÇO ORGANIZADOR DE ARQUIVOS INICIADO
+[2025-10-08 03:28:53] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:28:53] [INFO ] Application started. Press Ctrl+C to shut down.
+[2025-10-08 03:28:53] [INFO ] Hosting environment: Development
+[2025-10-08 03:28:53] [INFO ] Content root path: C:\AutoComput\OrganizadorArquivos\OrganizadorService
+[2025-10-08 03:28:56] [INFO ] 🔍 Executando primeira organização...
+[2025-10-08 03:28:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:28:56] [INFO ] 🔄 Iniciando organização: 08/10/2025 03:28:56
+[2025-10-08 03:28:56] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-08 03:33:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:33:56] [INFO ] 🔄 Iniciando organização: 08/10/2025 03:33:56
+[2025-10-08 03:33:56] [INFO ] 📁 Encontrados 6 arquivo(s) para processar
+[2025-10-08 03:33:56] [INFO ] ✓ 1056653.jpg → Imagens
+[2025-10-08 03:33:56] [INFO ] ✓ 1371030.png → Imagens
+[2025-10-08 03:33:56] [INFO ] ✓ 1401485.png → Imagens
+[2025-10-08 03:33:56] [INFO ] ✓ 4.png → Imagens
+[2025-10-08 03:33:56] [INFO ] ✓ 4yk6yf7qhxsf1.png → Imagens
+[2025-10-08 03:33:56] [INFO ] ✓ a5f70db43b01ed295f8250bf8b4d7361.jpg → Imagens
+[2025-10-08 03:33:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 03:33:56] [INFO ] ✓ Organização concluída em 0,08s
+[2025-10-08 03:33:56] [INFO ] 📊 Movidos: 6 | Ignorados: 0 | Erros: 0
+[2025-10-08 03:33:56] [INFO ] 📈 Por categoria:
+[2025-10-08 03:33:56] [INFO ]    • Imagens: 6 arquivo(s)
+[2025-10-08 03:33:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 20:56:18] [INFO ] 👁 Monitor de configuração ativado: C:\AutoComput\OrganizadorArquivos\config.json
+[2025-10-08 20:56:18] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 20:56:18] [INFO ] ⚙ CONFIGURAÇÃO CARREGADA
+[2025-10-08 20:56:18] [INFO ] 📂 Pasta Alvo: C:\Users\senna\Downloads
+[2025-10-08 20:56:18] [INFO ] ⏱ Intervalo: 5 minuto(s)
+[2025-10-08 20:56:18] [INFO ] 📋 Categorias Personalizadas: 10
+[2025-10-08 20:56:18] [INFO ]    • Imagens → C:\Users\senna\OneDrive\Pictures
+[2025-10-08 20:56:18] [INFO ]    • Documentos → C:\Users\senna\OneDrive\Documents
+[2025-10-08 20:56:18] [INFO ]    • Videos → C:\Users\senna\Videos
+[2025-10-08 20:56:18] [INFO ]    • Audios → C:\Users\senna\Music
+[2025-10-08 20:56:18] [INFO ]    • Planilhas → C:\MeusArquivos\Planilhas
+[2025-10-08 20:56:18] [INFO ]    • Apresentações → C:\MeusArquivos\Apresentacoes
+[2025-10-08 20:56:18] [INFO ]    • Compactados → C:\Domus C\ArquivosCompactados
+[2025-10-08 20:56:18] [INFO ]    • Executaveis → C:\Domus C\Programas Instalados no pc
+[2025-10-08 20:56:18] [INFO ]    • Código → C:\Dev\CodigoFonte
+[2025-10-08 20:56:18] [INFO ]    • Outros → C:\Domus C\Outros
+[2025-10-08 20:56:18] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 20:56:18] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 20:56:18] [INFO ] 🚀 SERVIÇO ORGANIZADOR DE ARQUIVOS INICIADO
+[2025-10-08 20:56:18] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 20:56:19] [INFO ] Application started. Press Ctrl+C to shut down.
+[2025-10-08 20:56:19] [INFO ] Hosting environment: Production
+[2025-10-08 20:56:19] [INFO ] Content root path: C:\AutoComput\OrganizadorArquivos\OrganizadorService\bin\Debug\net8.0
+[2025-10-08 20:56:22] [INFO ] 🔍 Executando primeira organização...
+[2025-10-08 20:56:22] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 20:56:22] [INFO ] 🔄 Iniciando organização: 08/10/2025 20:56:22
+[2025-10-08 20:56:22] [INFO ] 📁 Encontrados 3 arquivo(s) para processar
+[2025-10-08 20:56:22] [INFO ] ✓ 202510707.pdf → Documentos
+[2025-10-08 20:56:22] [INFO ] ✓ 39760025850826578412.pdf → Documentos
+[2025-10-08 20:56:22] [INFO ] ✓ Boleto_TC17086550004039646.pdf → Documentos
+[2025-10-08 20:56:22] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-08 20:56:22] [INFO ] ✓ Organização concluída em 0,06s
+[2025-10-08 20:56:22] [INFO ] 📊 Movidos: 3 | Ignorados: 0 | Erros: 0
+[2025-10-08 20:56:22] [INFO ] 📈 Por categoria:
+[2025-10-08 20:56:22] [INFO ]    • Documentos: 3 arquivo(s)
+[2025-10-08 20:56:22] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

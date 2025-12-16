@@ -1,0 +1,952 @@
+[2025-10-10 02:28:30] [INFO ] 👁 Monitor de configuração ativado: C:\AutoComput\OrganizadorArquivos\config.json
+[2025-10-10 02:28:30] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:28:30] [INFO ] ⚙ CONFIGURAÇÃO CARREGADA
+[2025-10-10 02:28:30] [INFO ] 📂 Pasta Alvo: C:\Users\senna\Downloads
+[2025-10-10 02:28:30] [INFO ] ⏱ Intervalo: 1 minuto(s)
+[2025-10-10 02:28:30] [INFO ] 📋 Categorias Personalizadas: 10
+[2025-10-10 02:28:30] [INFO ]    • Imagens → C:\Users\senna\OneDrive\Pictures
+[2025-10-10 02:28:30] [INFO ]    • Documentos → C:\Users\senna\OneDrive\Documents
+[2025-10-10 02:28:30] [INFO ]    • Videos → C:\Users\senna\Videos
+[2025-10-10 02:28:30] [INFO ]    • Audios → C:\Users\senna\Music
+[2025-10-10 02:28:30] [INFO ]    • Planilhas → C:\MeusArquivos\Planilhas
+[2025-10-10 02:28:30] [INFO ]    • Apresentações → C:\MeusArquivos\Apresentacoes
+[2025-10-10 02:28:30] [INFO ]    • Compactados → C:\Domus C\ArquivosCompactados
+[2025-10-10 02:28:30] [INFO ]    • Executaveis → C:\Domus C\Programas Instalados no pc
+[2025-10-10 02:28:30] [INFO ]    • Código → C:\Dev\CodigoFonte
+[2025-10-10 02:28:30] [INFO ]    • Outros → C:\Domus C\Outros
+[2025-10-10 02:28:30] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:28:30] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:28:30] [INFO ] 🚀 SERVIÇO ORGANIZADOR DE ARQUIVOS INICIADO
+[2025-10-10 02:28:30] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:28:30] [INFO ] Application started. Hosting environment: Production; Content root path: C:\AutoComput\OrganizadorArquivos\OrganizadorService\bin\Debug\net8.0\
+[2025-10-10 02:28:33] [INFO ] 🔍 Executando primeira organização...
+[2025-10-10 02:28:33] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:28:33] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:28:33
+[2025-10-10 02:28:33] [INFO ] 📁 Encontrados 4 arquivo(s) para processar
+[2025-10-10 02:28:33] [INFO ] ✓ Cópia de Ad maiorem Dei gloriam (1).png → Imagens
+[2025-10-10 02:28:33] [INFO ] ✓ Cópia de Ad maiorem Dei gloriam (2).png → Imagens
+[2025-10-10 02:28:33] [INFO ] ✓ Cópia de Ad maiorem Dei gloriam.png → Imagens
+[2025-10-10 02:28:33] [INFO ] ✓ Victor_Meirelles_-_'Battle_of_Guarara... → Imagens
+[2025-10-10 02:28:33] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:28:33] [INFO ] ✓ Organização concluída em 0,52s
+[2025-10-10 02:28:33] [INFO ] 📊 Movidos: 4 | Ignorados: 0 | Erros: 0
+[2025-10-10 02:28:33] [INFO ] 📈 Por categoria:
+[2025-10-10 02:28:33] [INFO ]    • Imagens: 4 arquivo(s)
+[2025-10-10 02:28:33] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:29:33] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:29:33] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:29:33
+[2025-10-10 02:29:33] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:29:54] [INFO ] Application is shutting down...
+[2025-10-10 02:29:54] [INFO ] 🛑 Encerrando serviço...
+[2025-10-10 02:29:55] [INFO ] ⏹ Operação cancelada - serviço sendo encerrado
+[2025-10-10 02:29:55] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:29:55] [INFO ] 🛑 SERVIÇO ORGANIZADOR DE ARQUIVOS ENCERRADO
+[2025-10-10 02:29:55] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:30:46] [INFO ] 👁 Monitor de configuração ativado: C:\AutoComput\OrganizadorArquivos\config.json
+[2025-10-10 02:30:47] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:30:47] [INFO ] ⚙ CONFIGURAÇÃO CARREGADA
+[2025-10-10 02:30:47] [INFO ] 📂 Pasta Alvo: C:\Users\senna\Downloads
+[2025-10-10 02:30:47] [INFO ] ⏱ Intervalo: 1 minuto(s)
+[2025-10-10 02:30:47] [INFO ] 📋 Categorias Personalizadas: 10
+[2025-10-10 02:30:47] [INFO ]    • Imagens → C:\Users\senna\OneDrive\Pictures
+[2025-10-10 02:30:47] [INFO ]    • Documentos → C:\Users\senna\OneDrive\Documents
+[2025-10-10 02:30:47] [INFO ]    • Videos → C:\Users\senna\Videos
+[2025-10-10 02:30:47] [INFO ]    • Audios → C:\Users\senna\Music
+[2025-10-10 02:30:47] [INFO ]    • Planilhas → C:\MeusArquivos\Planilhas
+[2025-10-10 02:30:47] [INFO ]    • Apresentações → C:\MeusArquivos\Apresentacoes
+[2025-10-10 02:30:47] [INFO ]    • Compactados → C:\Domus C\ArquivosCompactados
+[2025-10-10 02:30:47] [INFO ]    • Executaveis → C:\Domus C\Programas Instalados no pc
+[2025-10-10 02:30:47] [INFO ]    • Código → C:\Dev\CodigoFonte
+[2025-10-10 02:30:47] [INFO ]    • Outros → C:\Domus C\Outros
+[2025-10-10 02:30:47] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:30:47] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:30:47] [INFO ] 🚀 SERVIÇO ORGANIZADOR DE ARQUIVOS INICIADO
+[2025-10-10 02:30:47] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:30:47] [INFO ] Application started. Hosting environment: Production; Content root path: C:\AutoComput\OrganizadorArquivos\OrganizadorService\bin\Debug\net8.0\
+[2025-10-10 02:30:50] [INFO ] 🔍 Executando primeira organização...
+[2025-10-10 02:30:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:30:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:30:50
+[2025-10-10 02:30:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:31:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:31:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:31:50
+[2025-10-10 02:31:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:32:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:32:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:32:50
+[2025-10-10 02:32:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:33:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:33:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:33:50
+[2025-10-10 02:33:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:34:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:34:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:34:50
+[2025-10-10 02:34:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:35:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:35:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:35:50
+[2025-10-10 02:35:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:36:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:36:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:36:50
+[2025-10-10 02:36:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:37:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:37:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:37:50
+[2025-10-10 02:37:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:38:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:38:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:38:50
+[2025-10-10 02:38:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:39:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:39:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:39:50
+[2025-10-10 02:39:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:40:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:40:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:40:50
+[2025-10-10 02:40:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:41:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:41:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:41:50
+[2025-10-10 02:41:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:42:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:42:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:42:50
+[2025-10-10 02:42:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:43:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:43:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:43:50
+[2025-10-10 02:43:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:44:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:44:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:44:50
+[2025-10-10 02:44:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:45:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:45:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:45:50
+[2025-10-10 02:45:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:46:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:46:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:46:50
+[2025-10-10 02:46:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:47:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:47:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:47:50
+[2025-10-10 02:47:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:48:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:48:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:48:50
+[2025-10-10 02:48:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:49:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:49:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:49:50
+[2025-10-10 02:49:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:50:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:50:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:50:50
+[2025-10-10 02:50:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:51:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:51:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:51:50
+[2025-10-10 02:51:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:52:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:52:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:52:50
+[2025-10-10 02:52:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:53:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:53:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:53:50
+[2025-10-10 02:53:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:54:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:54:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:54:50
+[2025-10-10 02:54:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:55:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:55:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:55:50
+[2025-10-10 02:55:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:56:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:56:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:56:50
+[2025-10-10 02:56:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:57:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:57:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:57:50
+[2025-10-10 02:57:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:58:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:58:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:58:50
+[2025-10-10 02:58:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 02:59:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 02:59:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 02:59:50
+[2025-10-10 02:59:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:00:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:00:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:00:50
+[2025-10-10 03:00:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:01:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:01:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:01:50
+[2025-10-10 03:01:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:02:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:02:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:02:50
+[2025-10-10 03:02:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:03:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:03:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:03:50
+[2025-10-10 03:03:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:04:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:04:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:04:50
+[2025-10-10 03:04:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:05:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:05:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:05:50
+[2025-10-10 03:05:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:06:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:06:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:06:50
+[2025-10-10 03:06:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:07:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:07:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:07:50
+[2025-10-10 03:07:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:08:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:08:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:08:50
+[2025-10-10 03:08:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:09:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:09:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:09:50
+[2025-10-10 03:09:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:10:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:10:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:10:50
+[2025-10-10 03:10:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:11:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:11:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:11:50
+[2025-10-10 03:11:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:12:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:12:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:12:50
+[2025-10-10 03:12:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:13:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:13:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:13:50
+[2025-10-10 03:13:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:14:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:14:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:14:50
+[2025-10-10 03:14:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:15:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:15:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:15:50
+[2025-10-10 03:15:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:16:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:16:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:16:50
+[2025-10-10 03:16:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:17:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:17:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:17:50
+[2025-10-10 03:17:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:18:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:18:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:18:50
+[2025-10-10 03:18:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:19:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:19:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:19:50
+[2025-10-10 03:19:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:20:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:20:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:20:50
+[2025-10-10 03:20:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:21:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:21:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:21:50
+[2025-10-10 03:21:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:22:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:22:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:22:50
+[2025-10-10 03:22:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:23:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:23:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:23:50
+[2025-10-10 03:23:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:24:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:24:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:24:50
+[2025-10-10 03:24:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:25:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:25:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:25:50
+[2025-10-10 03:25:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:26:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:26:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:26:50
+[2025-10-10 03:26:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:27:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:27:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:27:50
+[2025-10-10 03:27:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:28:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:28:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:28:50
+[2025-10-10 03:28:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:29:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:29:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:29:50
+[2025-10-10 03:29:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:30:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:30:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:30:50
+[2025-10-10 03:30:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:31:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:31:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:31:50
+[2025-10-10 03:31:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:32:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:32:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:32:50
+[2025-10-10 03:32:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:33:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:33:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:33:50
+[2025-10-10 03:33:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:34:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:34:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:34:50
+[2025-10-10 03:34:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:35:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:35:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:35:50
+[2025-10-10 03:35:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:36:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:36:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:36:50
+[2025-10-10 03:36:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:37:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:37:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:37:50
+[2025-10-10 03:37:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:38:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:38:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:38:50
+[2025-10-10 03:38:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:39:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:39:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:39:50
+[2025-10-10 03:39:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:40:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:40:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:40:50
+[2025-10-10 03:40:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:41:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:41:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:41:50
+[2025-10-10 03:41:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:42:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:42:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:42:50
+[2025-10-10 03:42:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:43:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:43:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:43:50
+[2025-10-10 03:43:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:44:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:44:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:44:50
+[2025-10-10 03:44:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:45:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:45:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:45:50
+[2025-10-10 03:45:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:46:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:46:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:46:50
+[2025-10-10 03:46:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:47:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:47:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:47:50
+[2025-10-10 03:47:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:48:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:48:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:48:50
+[2025-10-10 03:48:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:49:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:49:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:49:50
+[2025-10-10 03:49:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:50:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:50:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:50:50
+[2025-10-10 03:50:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:51:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:51:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:51:50
+[2025-10-10 03:51:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:52:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:52:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:52:50
+[2025-10-10 03:52:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:53:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:53:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:53:50
+[2025-10-10 03:53:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:54:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:54:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:54:50
+[2025-10-10 03:54:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:55:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:55:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:55:50
+[2025-10-10 03:55:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:56:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:56:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:56:50
+[2025-10-10 03:56:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:57:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:57:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:57:50
+[2025-10-10 03:57:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:58:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:58:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:58:50
+[2025-10-10 03:58:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 03:59:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 03:59:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 03:59:50
+[2025-10-10 03:59:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:00:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:00:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:00:50
+[2025-10-10 04:00:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:01:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:01:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:01:50
+[2025-10-10 04:01:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:02:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:02:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:02:50
+[2025-10-10 04:02:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:03:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:03:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:03:50
+[2025-10-10 04:03:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:04:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:04:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:04:50
+[2025-10-10 04:04:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:05:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:05:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:05:50
+[2025-10-10 04:05:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:06:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:06:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:06:50
+[2025-10-10 04:06:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:07:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:07:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:07:50
+[2025-10-10 04:07:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:08:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:08:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:08:50
+[2025-10-10 04:08:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:09:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:09:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:09:50
+[2025-10-10 04:09:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:10:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:10:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:10:50
+[2025-10-10 04:10:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:11:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:11:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:11:50
+[2025-10-10 04:11:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:12:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:12:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:12:50
+[2025-10-10 04:12:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:13:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:13:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:13:50
+[2025-10-10 04:13:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:14:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:14:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:14:50
+[2025-10-10 04:14:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:15:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:15:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:15:50
+[2025-10-10 04:15:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:16:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:16:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:16:50
+[2025-10-10 04:16:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:17:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:17:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:17:50
+[2025-10-10 04:17:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:18:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:18:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:18:50
+[2025-10-10 04:18:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:19:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:19:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:19:50
+[2025-10-10 04:19:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:20:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:20:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:20:50
+[2025-10-10 04:20:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:21:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:21:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:21:50
+[2025-10-10 04:21:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:22:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:22:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:22:50
+[2025-10-10 04:22:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:23:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:23:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:23:50
+[2025-10-10 04:23:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:24:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:24:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:24:50
+[2025-10-10 04:24:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:25:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:25:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:25:50
+[2025-10-10 04:25:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:26:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:26:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:26:50
+[2025-10-10 04:26:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:27:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:27:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:27:50
+[2025-10-10 04:27:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:28:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:28:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:28:50
+[2025-10-10 04:28:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:29:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:29:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:29:50
+[2025-10-10 04:29:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:30:50] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:30:50] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:30:50
+[2025-10-10 04:30:50] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:31:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:31:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:31:51
+[2025-10-10 04:31:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:32:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:32:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:32:51
+[2025-10-10 04:32:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:33:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:33:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:33:51
+[2025-10-10 04:33:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:34:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:34:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:34:51
+[2025-10-10 04:34:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:35:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:35:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:35:51
+[2025-10-10 04:35:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:36:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:36:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:36:51
+[2025-10-10 04:36:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:37:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:37:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:37:51
+[2025-10-10 04:37:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:38:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:38:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:38:51
+[2025-10-10 04:38:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:39:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:39:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:39:51
+[2025-10-10 04:39:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:40:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:40:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:40:51
+[2025-10-10 04:40:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:41:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:41:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:41:51
+[2025-10-10 04:41:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:42:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:42:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:42:51
+[2025-10-10 04:42:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:43:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:43:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:43:51
+[2025-10-10 04:43:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:44:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:44:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:44:51
+[2025-10-10 04:44:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:45:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:45:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:45:51
+[2025-10-10 04:45:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:46:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:46:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:46:51
+[2025-10-10 04:46:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:47:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:47:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:47:51
+[2025-10-10 04:47:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:48:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:48:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:48:51
+[2025-10-10 04:48:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:49:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:49:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:49:51
+[2025-10-10 04:49:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:50:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:50:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:50:51
+[2025-10-10 04:50:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:51:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:51:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:51:51
+[2025-10-10 04:51:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:52:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:52:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:52:51
+[2025-10-10 04:52:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:53:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:53:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:53:51
+[2025-10-10 04:53:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:54:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:54:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:54:51
+[2025-10-10 04:54:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:55:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:55:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:55:51
+[2025-10-10 04:55:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:56:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:56:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:56:51
+[2025-10-10 04:56:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:57:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:57:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:57:51
+[2025-10-10 04:57:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:58:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:58:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:58:51
+[2025-10-10 04:58:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 04:59:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 04:59:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 04:59:51
+[2025-10-10 04:59:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 05:00:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 05:00:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 05:00:51
+[2025-10-10 05:00:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 05:01:51] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 05:01:51] [INFO ] 🔄 Iniciando organização: 10/10/2025 05:01:51
+[2025-10-10 05:01:51] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 05:02:11] [INFO ] Application is shutting down...
+[2025-10-10 05:02:11] [INFO ] 🛑 Encerrando serviço...
+[2025-10-10 05:02:11] [INFO ] ⏹ Operação cancelada - serviço sendo encerrado
+[2025-10-10 05:02:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 05:02:11] [INFO ] 🛑 SERVIÇO ORGANIZADOR DE ARQUIVOS ENCERRADO
+[2025-10-10 05:02:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:24:54] [INFO ] 👁 Monitor de configuração ativado: C:\AutoComput\OrganizadorArquivos\config.json
+[2025-10-10 15:24:54] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:24:54] [INFO ] ⚙ CONFIGURAÇÃO CARREGADA
+[2025-10-10 15:24:54] [INFO ] 📂 Pasta Alvo: C:\Users\senna\Downloads
+[2025-10-10 15:24:54] [INFO ] ⏱ Intervalo: 1 minuto(s)
+[2025-10-10 15:24:54] [INFO ] 📋 Categorias Personalizadas: 10
+[2025-10-10 15:24:54] [INFO ]    • Imagens → C:\Users\senna\OneDrive\Pictures
+[2025-10-10 15:24:54] [INFO ]    • Documentos → C:\Users\senna\OneDrive\Documents
+[2025-10-10 15:24:54] [INFO ]    • Videos → C:\Users\senna\Videos
+[2025-10-10 15:24:54] [INFO ]    • Audios → C:\Users\senna\Music
+[2025-10-10 15:24:54] [INFO ]    • Planilhas → C:\MeusArquivos\Planilhas
+[2025-10-10 15:24:54] [INFO ]    • Apresentações → C:\MeusArquivos\Apresentacoes
+[2025-10-10 15:24:54] [INFO ]    • Compactados → C:\Domus C\ArquivosCompactados
+[2025-10-10 15:24:54] [INFO ]    • Executaveis → C:\Domus C\Programas Instalados no pc
+[2025-10-10 15:24:54] [INFO ]    • Código → C:\Dev\CodigoFonte
+[2025-10-10 15:24:54] [INFO ]    • Outros → C:\Domus C\Outros
+[2025-10-10 15:24:54] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:24:54] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:24:54] [INFO ] 🚀 SERVIÇO ORGANIZADOR DE ARQUIVOS INICIADO
+[2025-10-10 15:24:54] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:24:54] [INFO ] Application started. Hosting environment: Production; Content root path: C:\AutoComput\OrganizadorArquivos\OrganizadorService\bin\Debug\net8.0\
+[2025-10-10 15:24:57] [INFO ] 🔍 Executando primeira organização...
+[2025-10-10 15:24:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:24:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:24:57
+[2025-10-10 15:24:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:25:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:25:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:25:57
+[2025-10-10 15:25:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:26:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:26:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:26:57
+[2025-10-10 15:26:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:27:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:27:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:27:57
+[2025-10-10 15:27:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:28:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:28:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:28:57
+[2025-10-10 15:28:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:29:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:29:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:29:57
+[2025-10-10 15:29:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:30:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:30:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:30:57
+[2025-10-10 15:30:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:31:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:31:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:31:57
+[2025-10-10 15:31:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:32:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:32:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:32:57
+[2025-10-10 15:32:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:33:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:33:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:33:57
+[2025-10-10 15:33:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:34:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:34:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:34:57
+[2025-10-10 15:34:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:35:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:35:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:35:57
+[2025-10-10 15:35:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:36:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:36:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:36:57
+[2025-10-10 15:36:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:37:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:37:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:37:57
+[2025-10-10 15:37:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:38:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:38:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:38:57
+[2025-10-10 15:38:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:39:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:39:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:39:57
+[2025-10-10 15:39:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:40:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:40:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:40:57
+[2025-10-10 15:40:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:41:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:41:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:41:57
+[2025-10-10 15:41:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:42:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:42:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:42:57
+[2025-10-10 15:42:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:43:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:43:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:43:57
+[2025-10-10 15:43:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:44:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:44:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:44:57
+[2025-10-10 15:44:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:45:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:45:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:45:57
+[2025-10-10 15:45:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:46:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:46:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:46:57
+[2025-10-10 15:46:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:47:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:47:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:47:57
+[2025-10-10 15:47:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:48:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:48:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:48:57
+[2025-10-10 15:48:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:49:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:49:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:49:57
+[2025-10-10 15:49:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:50:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:50:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:50:57
+[2025-10-10 15:50:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:51:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:51:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:51:57
+[2025-10-10 15:51:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:52:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:52:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:52:57
+[2025-10-10 15:52:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:53:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:53:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:53:57
+[2025-10-10 15:53:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:54:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:54:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:54:57
+[2025-10-10 15:54:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:55:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:55:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:55:57
+[2025-10-10 15:55:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:56:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:56:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:56:57
+[2025-10-10 15:56:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:57:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:57:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:57:57
+[2025-10-10 15:57:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:58:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:58:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:58:57
+[2025-10-10 15:58:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 15:59:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 15:59:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 15:59:57
+[2025-10-10 15:59:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:00:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:00:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:00:57
+[2025-10-10 16:00:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:01:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:01:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:01:57
+[2025-10-10 16:01:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:02:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:02:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:02:57
+[2025-10-10 16:02:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:03:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:03:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:03:57
+[2025-10-10 16:03:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:04:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:04:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:04:57
+[2025-10-10 16:04:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:05:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:05:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:05:57
+[2025-10-10 16:05:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:06:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:06:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:06:57
+[2025-10-10 16:06:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:07:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:07:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:07:57
+[2025-10-10 16:07:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:08:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:08:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:08:57
+[2025-10-10 16:08:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:09:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:09:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:09:57
+[2025-10-10 16:09:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:10:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:10:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:10:57
+[2025-10-10 16:10:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:11:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:11:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:11:57
+[2025-10-10 16:11:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:12:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:12:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:12:57
+[2025-10-10 16:12:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:13:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:13:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:13:57
+[2025-10-10 16:13:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:14:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:14:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:14:57
+[2025-10-10 16:14:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:15:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:15:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:15:57
+[2025-10-10 16:15:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:16:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:16:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:16:57
+[2025-10-10 16:16:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:17:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:17:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:17:57
+[2025-10-10 16:17:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:18:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:18:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:18:57
+[2025-10-10 16:18:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:19:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:19:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:19:57
+[2025-10-10 16:19:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:20:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:20:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:20:57
+[2025-10-10 16:20:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:21:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:21:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:21:57
+[2025-10-10 16:21:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:22:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:22:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:22:57
+[2025-10-10 16:22:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:23:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:23:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:23:57
+[2025-10-10 16:23:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:24:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:24:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:24:57
+[2025-10-10 16:24:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:25:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:25:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:25:57
+[2025-10-10 16:25:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:26:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:26:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:26:57
+[2025-10-10 16:26:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:27:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:27:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:27:57
+[2025-10-10 16:27:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:28:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:28:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:28:57
+[2025-10-10 16:28:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:29:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:29:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:29:57
+[2025-10-10 16:29:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:30:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:30:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:30:57
+[2025-10-10 16:30:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:31:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:31:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:31:57
+[2025-10-10 16:31:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:32:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:32:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:32:57
+[2025-10-10 16:32:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:33:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:33:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:33:57
+[2025-10-10 16:33:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:34:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:34:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:34:57
+[2025-10-10 16:34:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:35:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:35:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:35:57
+[2025-10-10 16:35:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:36:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:36:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:36:57
+[2025-10-10 16:36:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:37:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:37:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:37:57
+[2025-10-10 16:37:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:38:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:38:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:38:57
+[2025-10-10 16:38:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:39:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:39:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:39:57
+[2025-10-10 16:39:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:40:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:40:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:40:57
+[2025-10-10 16:40:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:41:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:41:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:41:57
+[2025-10-10 16:41:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:42:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:42:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:42:57
+[2025-10-10 16:42:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:43:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:43:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:43:57
+[2025-10-10 16:43:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:44:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:44:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:44:57
+[2025-10-10 16:44:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:45:57] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:45:57] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:45:57
+[2025-10-10 16:45:57] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:46:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:46:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:46:58
+[2025-10-10 16:46:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:47:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:47:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:47:58
+[2025-10-10 16:47:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:48:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:48:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:48:58
+[2025-10-10 16:48:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:49:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:49:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:49:58
+[2025-10-10 16:49:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:50:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:50:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:50:58
+[2025-10-10 16:50:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:51:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:51:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:51:58
+[2025-10-10 16:51:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:52:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:52:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:52:58
+[2025-10-10 16:52:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:53:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:53:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:53:58
+[2025-10-10 16:53:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:54:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:54:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:54:58
+[2025-10-10 16:54:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:55:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:55:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:55:58
+[2025-10-10 16:55:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:56:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:56:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:56:58
+[2025-10-10 16:56:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:57:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:57:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:57:58
+[2025-10-10 16:57:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:58:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:58:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:58:58
+[2025-10-10 16:58:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 16:59:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 16:59:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 16:59:58
+[2025-10-10 16:59:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:00:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:00:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:00:58
+[2025-10-10 17:00:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:01:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:01:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:01:58
+[2025-10-10 17:01:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:02:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:02:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:02:58
+[2025-10-10 17:02:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:03:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:03:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:03:58
+[2025-10-10 17:03:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:04:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:04:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:04:58
+[2025-10-10 17:04:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:05:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:05:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:05:58
+[2025-10-10 17:05:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:06:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:06:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:06:58
+[2025-10-10 17:06:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:07:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:07:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:07:58
+[2025-10-10 17:07:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:08:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:08:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:08:58
+[2025-10-10 17:08:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:09:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:09:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:09:58
+[2025-10-10 17:09:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:10:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:10:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:10:58
+[2025-10-10 17:10:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:11:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:11:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:11:58
+[2025-10-10 17:11:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:12:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:12:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:12:58
+[2025-10-10 17:12:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:13:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:13:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:13:58
+[2025-10-10 17:13:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:14:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:14:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:14:58
+[2025-10-10 17:14:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:15:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:15:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:15:58
+[2025-10-10 17:15:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:16:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:16:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:16:58
+[2025-10-10 17:16:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:17:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:17:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:17:58
+[2025-10-10 17:17:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:18:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:18:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:18:58
+[2025-10-10 17:18:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:19:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:19:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:19:58
+[2025-10-10 17:19:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:20:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:20:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:20:58
+[2025-10-10 17:20:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:21:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:21:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:21:58
+[2025-10-10 17:21:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:22:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:22:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:22:58
+[2025-10-10 17:22:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:23:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:23:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:23:58
+[2025-10-10 17:23:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:24:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:24:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:24:58
+[2025-10-10 17:24:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:25:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:25:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:25:58
+[2025-10-10 17:25:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:26:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:26:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:26:58
+[2025-10-10 17:26:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:27:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:27:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:27:58
+[2025-10-10 17:27:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:28:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:28:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:28:58
+[2025-10-10 17:28:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:29:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:29:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:29:58
+[2025-10-10 17:29:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:30:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:30:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:30:58
+[2025-10-10 17:30:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:31:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:31:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:31:58
+[2025-10-10 17:31:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:32:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:32:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:32:58
+[2025-10-10 17:32:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:33:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:33:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:33:58
+[2025-10-10 17:33:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:34:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:34:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:34:58
+[2025-10-10 17:34:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:35:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:35:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:35:58
+[2025-10-10 17:35:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:36:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:36:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:36:58
+[2025-10-10 17:36:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-10 17:37:58] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-10 17:37:58] [INFO ] 🔄 Iniciando organização: 10/10/2025 17:37:58
+[2025-10-10 17:37:58] [INFO ] ℹ Nenhum arquivo encontrado para organizar

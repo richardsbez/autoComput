@@ -1,0 +1,100 @@
+{
+  "nomeDoServico": "Organizador de Arquivos",
+  "pastaAlvo": "C:\\Users\\senna\\Downloads",
+  "intervaloMinutos": 5,
+  "caminhosPersonalizados": {
+    "Imagens": "C:\\Users\\senna\\OneDrive\\Pictures",
+    "Documentos": "C:\\Users\\senna\\OneDrive\\Documents",
+    "Videos": "C:\\Users\\senna\\Videos",
+    "Audios": "C:\\Users\\senna\\Music",
+    "Planilhas": "C:\\MeusArquivos\\Planilhas",
+    "Apresentações": "C:\\MeusArquivos\\Apresentacoes",
+    "Compactados": "C:\\Domus C\\ArquivosCompactados",
+    "Executaveis": "C:\\Domus C\\Programas Instalados no pc",
+    "Código": "C:\\Dev\\CodigoFonte",
+    "Outros": "C:\\Domus C\\Outros"
+  }
+}
+
+/*
+NOTAS DE CONFIGURAÇÃO:
+======================
+
+1. PASTA ALVO (pastaAlvo):
+   - Deve ser um caminho absoluto válido
+   - Exemplo: "C:\\Users\\SeuNome\\Downloads"
+   - Use \\\\ para separar pastas (escape do JSON)
+
+2. INTERVALO (intervaloMinutos):
+   - Valor mínimo: 1 minuto
+   - Valor máximo: 1440 minutos (24 horas)
+   - Recomendado: 5 minutos para uso normal
+
+3. CAMINHOS PERSONALIZADOS:
+   - Você pode adicionar ou remover categorias
+   - Se uma categoria não tiver caminho, será criada uma subpasta na pastaAlvo
+   - Categorias disponíveis:
+     * Imagens
+     * Documentos
+     * Videos
+     * Audios
+     * Planilhas
+     * Apresentações
+     * Compactados
+     * Executaveis
+     * Código
+     * Outros
+
+4. EXTENSÕES SUPORTADAS:
+   
+   Imagens:
+   - jpg, jpeg, png, gif, bmp, svg, webp, ico, tiff, tif, raw, heic, heif
+   
+   Documentos:
+   - doc, docx, pdf, txt, odt, rtf, tex, wpd, pages
+   
+   Planilhas:
+   - xls, xlsx, csv, ods, xlsm, xlsb, numbers
+   
+   Apresentações:
+   - ppt, pptx, odp, key
+   
+   Videos:
+   - mp4, avi, mkv, mov, wmv, flv, webm, m4v, mpg, mpeg, 3gp, ogv
+   
+   Audios:
+   - mp3, wav, flac, aac, ogg, wma, m4a, opus, ape, alac
+   
+   Compactados:
+   - zip, rar, 7z, tar, gz, bz2, xz, iso, dmg, cab
+   
+   Executaveis:
+   - exe, msi, bat, sh, cmd, app, deb, rpm, appimage
+   
+   Código:
+   - cs, java, py, js, ts, html, css, cpp, c, h, php, rb, go, rs, json, xml, yaml, yml
+
+5. DICAS:
+   - Faça backup deste arquivo antes de modificar
+   - O serviço recarrega automaticamente quando o arquivo é alterado
+   - Use caminhos absolutos (com letra da unidade)
+   - Evite caracteres especiais nos nomes de pastas
+   - Certifique-se de que as pastas de destino existem ou podem ser criadas
+
+6. LOGS:
+   - Logs diários em: C:\\AutoComput\\OrganizadorArquivos\\logs
+   - Formato: organizador_AAAAMMDD.log
+   - Logs antigos (30+ dias) são removidos automaticamente
+
+7. BACKUP AUTOMÁTICO:
+   - Ao salvar, um backup é criado como: config.json.bak
+   - Use em caso de erro na configuração
+
+8. EXEMPLO MÍNIMO:
+   {
+     "nomeDoServico": "Organizador",
+     "pastaAlvo": "C:\\Users\\SeuNome\\Downloads",
+     "intervaloMinutos": 5,
+     "caminhosPersonalizados": {}
+   }
+*/

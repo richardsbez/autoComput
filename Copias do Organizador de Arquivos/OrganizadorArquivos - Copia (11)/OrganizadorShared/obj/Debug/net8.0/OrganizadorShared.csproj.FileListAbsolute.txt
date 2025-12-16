@@ -1,0 +1,24 @@
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\bin\Debug\net8.0\OrganizadorShared.deps.json
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\bin\Debug\net8.0\OrganizadorShared.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\bin\Debug\net8.0\OrganizadorShared.pdb
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.GeneratedMSBuildEditorConfig.editorconfig
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.AssemblyInfoInputs.cache
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.AssemblyInfo.cs
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.csproj.CoreCompileInputs.cache
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\obj\Debug\net8.0\refint\OrganizadorShared.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.pdb
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\obj\Debug\net8.0\ref\OrganizadorShared.dll
+C:\AutoComput\OrganizadorArquivos\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.csproj.AssemblyReference.cache
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\bin\Debug\net8.0\OrganizadorShared.deps.json
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\bin\Debug\net8.0\OrganizadorShared.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\bin\Debug\net8.0\OrganizadorShared.pdb
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.csproj.AssemblyReference.cache
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.GeneratedMSBuildEditorConfig.editorconfig
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.AssemblyInfoInputs.cache
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.AssemblyInfo.cs
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.csproj.CoreCompileInputs.cache
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\obj\Debug\net8.0\refint\OrganizadorShared.dll
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\obj\Debug\net8.0\OrganizadorShared.pdb
+C:\AutoComput\OrganizadorArquivos - Copia (4)\OrganizadorShared\obj\Debug\net8.0\ref\OrganizadorShared.dll

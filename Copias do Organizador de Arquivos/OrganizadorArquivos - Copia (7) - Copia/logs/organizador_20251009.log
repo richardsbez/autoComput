@@ -1,0 +1,337 @@
+[2025-10-09 15:54:08] [INFO ] 👁 Monitor de configuração ativado: C:\AutoComput\OrganizadorArquivos\config.json
+[2025-10-09 15:54:08] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 15:54:08] [INFO ] ⚙ CONFIGURAÇÃO CARREGADA
+[2025-10-09 15:54:08] [INFO ] 📂 Pasta Alvo: C:\Users\senna\Downloads
+[2025-10-09 15:54:08] [INFO ] ⏱ Intervalo: 4 minuto(s)
+[2025-10-09 15:54:08] [INFO ] 📋 Categorias Personalizadas: 10
+[2025-10-09 15:54:08] [INFO ]    • Imagens → C:\Users\senna\OneDrive\Pictures
+[2025-10-09 15:54:08] [INFO ]    • Documentos → C:\Users\senna\OneDrive\Documents
+[2025-10-09 15:54:08] [INFO ]    • Videos → C:\Users\senna\Videos
+[2025-10-09 15:54:08] [INFO ]    • Audios → C:\Users\senna\Music
+[2025-10-09 15:54:08] [INFO ]    • Planilhas → C:\MeusArquivos\Planilhas
+[2025-10-09 15:54:08] [INFO ]    • Apresentações → C:\MeusArquivos\Apresentacoes
+[2025-10-09 15:54:08] [INFO ]    • Compactados → C:\Domus C\ArquivosCompactados
+[2025-10-09 15:54:08] [INFO ]    • Executaveis → C:\Domus C\Programas Instalados no pc
+[2025-10-09 15:54:08] [INFO ]    • Código → C:\Dev\CodigoFonte
+[2025-10-09 15:54:08] [INFO ]    • Outros → C:\Domus C\Outros
+[2025-10-09 15:54:08] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 15:54:08] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 15:54:08] [INFO ] 🚀 SERVIÇO ORGANIZADOR DE ARQUIVOS INICIADO
+[2025-10-09 15:54:08] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 15:54:08] [INFO ] Application started. Hosting environment: Production; Content root path: C:\AutoComput\OrganizadorArquivos\OrganizadorService\bin\Debug\net8.0\
+[2025-10-09 15:54:11] [INFO ] 🔍 Executando primeira organização...
+[2025-10-09 15:54:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 15:54:11] [INFO ] 🔄 Iniciando organização: 09/10/2025 15:54:11
+[2025-10-09 15:54:11] [INFO ] 📁 Encontrados 2 arquivo(s) para processar
+[2025-10-09 15:54:11] [INFO ] ✓ detran.pdf → Documentos
+[2025-10-09 15:54:11] [INFO ] ✓ TuxlerChromeExtensionHelperApp.exe → Executaveis
+[2025-10-09 15:54:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 15:54:11] [INFO ] ✓ Organização concluída em 0,20s
+[2025-10-09 15:54:11] [INFO ] 📊 Movidos: 2 | Ignorados: 0 | Erros: 0
+[2025-10-09 15:54:11] [INFO ] 📈 Por categoria:
+[2025-10-09 15:54:11] [INFO ]    • Documentos: 1 arquivo(s)
+[2025-10-09 15:54:11] [INFO ]    • Executaveis: 1 arquivo(s)
+[2025-10-09 15:54:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 15:58:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 15:58:11] [INFO ] 🔄 Iniciando organização: 09/10/2025 15:58:11
+[2025-10-09 15:58:11] [INFO ] 📁 Encontrados 12 arquivo(s) para processar
+[2025-10-09 15:58:11] [INFO ] ✓ 1056653.jpg → Imagens
+[2025-10-09 15:58:11] [INFO ] ✓ 1371030.png → Imagens
+[2025-10-09 15:58:11] [INFO ] ✓ 1401485.png → Imagens
+[2025-10-09 15:58:11] [INFO ] ✓ 4.png → Imagens
+[2025-10-09 15:58:11] [INFO ] ✓ 4yk6yf7qhxsf1.png → Imagens
+[2025-10-09 15:58:11] [INFO ] ✓ a5f70db43b01ed295f8250bf8b4d7361.jpg → Imagens
+[2025-10-09 15:58:11] [INFO ] ✓ astronaut-helmet-7680x4320-21334.jpg → Imagens
+[2025-10-09 15:58:11] [INFO ] ✓ battlefield-6-3840x2160-23613.jpeg → Imagens
+[2025-10-09 15:58:11] [INFO ] ✓ channels4_profile.jpg → Imagens
+[2025-10-09 15:58:11] [INFO ] ✓ cruz-templaria-1_xl.png → Imagens
+[2025-10-09 15:58:11] [INFO ] ✓ images (1).jpeg → Imagens
+[2025-10-09 15:58:11] [INFO ] ✓ image_processing20200201-29235-1knp9m... → Imagens
+[2025-10-09 15:58:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 15:58:11] [INFO ] ✓ Organização concluída em 0,18s
+[2025-10-09 15:58:11] [INFO ] 📊 Movidos: 12 | Ignorados: 0 | Erros: 0
+[2025-10-09 15:58:11] [INFO ] 📈 Por categoria:
+[2025-10-09 15:58:11] [INFO ]    • Imagens: 12 arquivo(s)
+[2025-10-09 15:58:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:02:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:02:11] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:02:11
+[2025-10-09 16:02:11] [INFO ] 📁 Encontrados 12 arquivo(s) para processar
+[2025-10-09 16:02:11] [INFO ] ✓ 1056653.jpg → Imagens
+[2025-10-09 16:02:11] [INFO ] ✓ 1371030.png → Imagens
+[2025-10-09 16:02:11] [INFO ] ✓ 1401485.png → Imagens
+[2025-10-09 16:02:11] [INFO ] ✓ 4.png → Imagens
+[2025-10-09 16:02:11] [INFO ] ✓ 4yk6yf7qhxsf1.png → Imagens
+[2025-10-09 16:02:11] [INFO ] ✓ a5f70db43b01ed295f8250bf8b4d7361.jpg → Imagens
+[2025-10-09 16:02:11] [INFO ] ✓ astronaut-helmet-7680x4320-21334.jpg → Imagens
+[2025-10-09 16:02:11] [INFO ] ✓ battlefield-6-3840x2160-23613.jpeg → Imagens
+[2025-10-09 16:02:11] [INFO ] ✓ channels4_profile.jpg → Imagens
+[2025-10-09 16:02:11] [INFO ] ✓ cruz-templaria-1_xl.png → Imagens
+[2025-10-09 16:02:11] [INFO ] ✓ images (1).jpeg → Imagens
+[2025-10-09 16:02:11] [INFO ] ✓ image_processing20200201-29235-1knp9m... → Imagens
+[2025-10-09 16:02:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:02:11] [INFO ] ✓ Organização concluída em 0,02s
+[2025-10-09 16:02:11] [INFO ] 📊 Movidos: 12 | Ignorados: 0 | Erros: 0
+[2025-10-09 16:02:11] [INFO ] 📈 Por categoria:
+[2025-10-09 16:02:11] [INFO ]    • Imagens: 12 arquivo(s)
+[2025-10-09 16:02:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:06:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:06:11] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:06:11
+[2025-10-09 16:06:11] [INFO ] 📁 Encontrados 16 arquivo(s) para processar
+[2025-10-09 16:06:11] [INFO ] ✓ 1056653.jpg → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ 1371030.png → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ 1401485.png → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ 4.png → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ 4yk6yf7qhxsf1.png → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ a5f70db43b01ed295f8250bf8b4d7361.jpg → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ astronaut-helmet-7680x4320-21334.jpg → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ battlefield-6-3840x2160-23613.jpeg → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ channels4_profile.jpg → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ cruz-templaria-1_xl.png → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ images (1).jpeg → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ images (2).jpeg → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ images (3) (1).jpeg → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ images (3).jpeg → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ images.jpeg → Imagens
+[2025-10-09 16:06:11] [INFO ] ✓ image_processing20200201-29235-1knp9m... → Imagens
+[2025-10-09 16:06:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:06:11] [INFO ] ✓ Organização concluída em 0,06s
+[2025-10-09 16:06:11] [INFO ] 📊 Movidos: 16 | Ignorados: 0 | Erros: 0
+[2025-10-09 16:06:11] [INFO ] 📈 Por categoria:
+[2025-10-09 16:06:11] [INFO ]    • Imagens: 16 arquivo(s)
+[2025-10-09 16:06:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:10:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:10:11] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:10:11
+[2025-10-09 16:10:11] [INFO ] 📁 Encontrados 8 arquivo(s) para processar
+[2025-10-09 16:10:11] [INFO ] ✓ 1056653.jpg → Imagens
+[2025-10-09 16:10:11] [INFO ] ✓ 1371030.png → Imagens
+[2025-10-09 16:10:11] [INFO ] ✓ 1401485.png → Imagens
+[2025-10-09 16:10:11] [INFO ] ✓ 4.png → Imagens
+[2025-10-09 16:10:11] [INFO ] ✓ 4yk6yf7qhxsf1.png → Imagens
+[2025-10-09 16:10:11] [INFO ] ✓ a5f70db43b01ed295f8250bf8b4d7361.jpg → Imagens
+[2025-10-09 16:10:11] [INFO ] ✓ astronaut-helmet-7680x4320-21334.jpg → Imagens
+[2025-10-09 16:10:11] [INFO ] ✓ battlefield-6-3840x2160-23613.jpeg → Imagens
+[2025-10-09 16:10:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:10:11] [INFO ] ✓ Organização concluída em 0,01s
+[2025-10-09 16:10:11] [INFO ] 📊 Movidos: 8 | Ignorados: 0 | Erros: 0
+[2025-10-09 16:10:11] [INFO ] 📈 Por categoria:
+[2025-10-09 16:10:11] [INFO ]    • Imagens: 8 arquivo(s)
+[2025-10-09 16:10:11] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:13:40] [INFO ] Application is shutting down...
+[2025-10-09 16:13:40] [INFO ] 🛑 Encerrando serviço...
+[2025-10-09 16:13:40] [INFO ] ⏹ Operação cancelada - serviço sendo encerrado
+[2025-10-09 16:13:40] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:13:40] [INFO ] 🛑 SERVIÇO ORGANIZADOR DE ARQUIVOS ENCERRADO
+[2025-10-09 16:13:40] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:13:53] [INFO ] 👁 Monitor de configuração ativado: C:\AutoComput\OrganizadorArquivos\config.json
+[2025-10-09 16:13:53] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:13:53] [INFO ] ⚙ CONFIGURAÇÃO CARREGADA
+[2025-10-09 16:13:53] [INFO ] 📂 Pasta Alvo: C:\Users\senna\Downloads
+[2025-10-09 16:13:53] [INFO ] ⏱ Intervalo: 1 minuto(s)
+[2025-10-09 16:13:53] [INFO ] 📋 Categorias Personalizadas: 10
+[2025-10-09 16:13:53] [INFO ]    • Imagens → C:\Users\senna\OneDrive\Pictures
+[2025-10-09 16:13:53] [INFO ]    • Documentos → C:\Users\senna\OneDrive\Documents
+[2025-10-09 16:13:53] [INFO ]    • Videos → C:\Users\senna\Videos
+[2025-10-09 16:13:53] [INFO ]    • Audios → C:\Users\senna\Music
+[2025-10-09 16:13:53] [INFO ]    • Planilhas → C:\MeusArquivos\Planilhas
+[2025-10-09 16:13:53] [INFO ]    • Apresentações → C:\MeusArquivos\Apresentacoes
+[2025-10-09 16:13:53] [INFO ]    • Compactados → C:\Domus C\ArquivosCompactados
+[2025-10-09 16:13:53] [INFO ]    • Executaveis → C:\Domus C\Programas Instalados no pc
+[2025-10-09 16:13:53] [INFO ]    • Código → C:\Dev\CodigoFonte
+[2025-10-09 16:13:53] [INFO ]    • Outros → C:\Domus C\Outros
+[2025-10-09 16:13:53] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:13:53] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:13:53] [INFO ] 🚀 SERVIÇO ORGANIZADOR DE ARQUIVOS INICIADO
+[2025-10-09 16:13:53] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:13:53] [INFO ] Application started. Hosting environment: Production; Content root path: C:\AutoComput\OrganizadorArquivos\OrganizadorService\bin\Debug\net8.0\
+[2025-10-09 16:13:56] [INFO ] 🔍 Executando primeira organização...
+[2025-10-09 16:13:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:13:56] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:13:56
+[2025-10-09 16:13:56] [INFO ] 📁 Encontrados 8 arquivo(s) para processar
+[2025-10-09 16:13:56] [INFO ] ✓ 1056653.jpg → Imagens
+[2025-10-09 16:13:56] [INFO ] ✓ 1371030.png → Imagens
+[2025-10-09 16:13:56] [INFO ] ✓ 1401485.png → Imagens
+[2025-10-09 16:13:56] [INFO ] ✓ 4.png → Imagens
+[2025-10-09 16:13:56] [INFO ] ✓ 4yk6yf7qhxsf1.png → Imagens
+[2025-10-09 16:13:56] [INFO ] ✓ a5f70db43b01ed295f8250bf8b4d7361.jpg → Imagens
+[2025-10-09 16:13:56] [INFO ] ✓ astronaut-helmet-7680x4320-21334.jpg → Imagens
+[2025-10-09 16:13:56] [INFO ] ✓ battlefield-6-3840x2160-23613.jpeg → Imagens
+[2025-10-09 16:13:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:13:56] [INFO ] ✓ Organização concluída em 0,04s
+[2025-10-09 16:13:56] [INFO ] 📊 Movidos: 8 | Ignorados: 0 | Erros: 0
+[2025-10-09 16:13:56] [INFO ] 📈 Por categoria:
+[2025-10-09 16:13:56] [INFO ]    • Imagens: 8 arquivo(s)
+[2025-10-09 16:13:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:14:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:14:56] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:14:56
+[2025-10-09 16:14:56] [INFO ] 📁 Encontrados 8 arquivo(s) para processar
+[2025-10-09 16:14:56] [INFO ] ✓ 1056653.jpg → Imagens
+[2025-10-09 16:14:56] [INFO ] ✓ 1371030.png → Imagens
+[2025-10-09 16:14:56] [INFO ] ✓ 1401485.png → Imagens
+[2025-10-09 16:14:56] [INFO ] ✓ 4.png → Imagens
+[2025-10-09 16:14:56] [INFO ] ✓ 4yk6yf7qhxsf1.png → Imagens
+[2025-10-09 16:14:56] [INFO ] ✓ a5f70db43b01ed295f8250bf8b4d7361.jpg → Imagens
+[2025-10-09 16:14:56] [INFO ] ✓ astronaut-helmet-7680x4320-21334.jpg → Imagens
+[2025-10-09 16:14:56] [INFO ] ✓ battlefield-6-3840x2160-23613.jpeg → Imagens
+[2025-10-09 16:14:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:14:56] [INFO ] ✓ Organização concluída em 0,01s
+[2025-10-09 16:14:56] [INFO ] 📊 Movidos: 8 | Ignorados: 0 | Erros: 0
+[2025-10-09 16:14:56] [INFO ] 📈 Por categoria:
+[2025-10-09 16:14:56] [INFO ]    • Imagens: 8 arquivo(s)
+[2025-10-09 16:14:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:15:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:15:56] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:15:56
+[2025-10-09 16:15:56] [INFO ] 📁 Encontrados 12 arquivo(s) para processar
+[2025-10-09 16:15:56] [INFO ] ✓ 1056653.jpg → Imagens
+[2025-10-09 16:15:56] [INFO ] ✓ 1371030.png → Imagens
+[2025-10-09 16:15:56] [INFO ] ✓ 1401485.png → Imagens
+[2025-10-09 16:15:56] [INFO ] ✓ 4.png → Imagens
+[2025-10-09 16:15:56] [INFO ] ✓ 4yk6yf7qhxsf1.png → Imagens
+[2025-10-09 16:15:56] [INFO ] ✓ a5f70db43b01ed295f8250bf8b4d7361.jpg → Imagens
+[2025-10-09 16:15:56] [INFO ] ✓ astronaut-helmet-7680x4320-21334.jpg → Imagens
+[2025-10-09 16:15:56] [INFO ] ✓ battlefield-6-3840x2160-23613.jpeg → Imagens
+[2025-10-09 16:15:56] [INFO ] ✓ channels4_profile.jpg → Imagens
+[2025-10-09 16:15:56] [INFO ] ✓ cruz-templaria-1_xl.png → Imagens
+[2025-10-09 16:15:56] [INFO ] ✓ images (1).jpeg → Imagens
+[2025-10-09 16:15:56] [INFO ] ✓ image_processing20200201-29235-1knp9m... → Imagens
+[2025-10-09 16:15:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:15:56] [INFO ] ✓ Organização concluída em 0,02s
+[2025-10-09 16:15:56] [INFO ] 📊 Movidos: 12 | Ignorados: 0 | Erros: 0
+[2025-10-09 16:15:56] [INFO ] 📈 Por categoria:
+[2025-10-09 16:15:56] [INFO ]    • Imagens: 12 arquivo(s)
+[2025-10-09 16:15:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:16:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:16:56] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:16:56
+[2025-10-09 16:16:56] [INFO ] 📁 Encontrados 12 arquivo(s) para processar
+[2025-10-09 16:16:56] [INFO ] ✓ 1056653.jpg → Imagens
+[2025-10-09 16:16:56] [INFO ] ✓ 1371030.png → Imagens
+[2025-10-09 16:16:56] [INFO ] ✓ 1401485.png → Imagens
+[2025-10-09 16:16:56] [INFO ] ✓ 4.png → Imagens
+[2025-10-09 16:16:56] [INFO ] ✓ 4yk6yf7qhxsf1.png → Imagens
+[2025-10-09 16:16:56] [INFO ] ✓ a5f70db43b01ed295f8250bf8b4d7361.jpg → Imagens
+[2025-10-09 16:16:56] [INFO ] ✓ astronaut-helmet-7680x4320-21334.jpg → Imagens
+[2025-10-09 16:16:56] [INFO ] ✓ battlefield-6-3840x2160-23613.jpeg → Imagens
+[2025-10-09 16:16:56] [INFO ] ✓ channels4_profile.jpg → Imagens
+[2025-10-09 16:16:56] [INFO ] ✓ cruz-templaria-1_xl.png → Imagens
+[2025-10-09 16:16:56] [INFO ] ✓ images (1).jpeg → Imagens
+[2025-10-09 16:16:56] [INFO ] ✓ image_processing20200201-29235-1knp9m... → Imagens
+[2025-10-09 16:16:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:16:56] [INFO ] ✓ Organização concluída em 0,02s
+[2025-10-09 16:16:56] [INFO ] 📊 Movidos: 12 | Ignorados: 0 | Erros: 0
+[2025-10-09 16:16:56] [INFO ] 📈 Por categoria:
+[2025-10-09 16:16:56] [INFO ]    • Imagens: 12 arquivo(s)
+[2025-10-09 16:16:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:17:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:17:56] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:17:56
+[2025-10-09 16:17:56] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:18:56] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:18:56] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:18:56
+[2025-10-09 16:18:56] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:19:53] [INFO ] Application is shutting down...
+[2025-10-09 16:19:53] [INFO ] 🛑 Encerrando serviço...
+[2025-10-09 16:19:53] [INFO ] ⏹ Operação cancelada - serviço sendo encerrado
+[2025-10-09 16:19:53] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:19:53] [INFO ] 🛑 SERVIÇO ORGANIZADOR DE ARQUIVOS ENCERRADO
+[2025-10-09 16:19:53] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:20:00] [INFO ] 👁 Monitor de configuração ativado: C:\AutoComput\OrganizadorArquivos\config.json
+[2025-10-09 16:20:00] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:20:00] [INFO ] ⚙ CONFIGURAÇÃO CARREGADA
+[2025-10-09 16:20:00] [INFO ] 📂 Pasta Alvo: C:\Users\senna\Downloads
+[2025-10-09 16:20:00] [INFO ] ⏱ Intervalo: 1 minuto(s)
+[2025-10-09 16:20:00] [INFO ] 📋 Categorias Personalizadas: 10
+[2025-10-09 16:20:00] [INFO ]    • Imagens → C:\Users\senna\OneDrive\Pictures
+[2025-10-09 16:20:00] [INFO ]    • Documentos → C:\Users\senna\OneDrive\Documents
+[2025-10-09 16:20:00] [INFO ]    • Videos → C:\Users\senna\Videos
+[2025-10-09 16:20:00] [INFO ]    • Audios → C:\Users\senna\Music
+[2025-10-09 16:20:00] [INFO ]    • Planilhas → C:\MeusArquivos\Planilhas
+[2025-10-09 16:20:00] [INFO ]    • Apresentações → C:\MeusArquivos\Apresentacoes
+[2025-10-09 16:20:00] [INFO ]    • Compactados → C:\Domus C\ArquivosCompactados
+[2025-10-09 16:20:00] [INFO ]    • Executaveis → C:\Domus C\Programas Instalados no pc
+[2025-10-09 16:20:00] [INFO ]    • Código → C:\Dev\CodigoFonte
+[2025-10-09 16:20:00] [INFO ]    • Outros → C:\Domus C\Outros
+[2025-10-09 16:20:00] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:20:00] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:20:00] [INFO ] 🚀 SERVIÇO ORGANIZADOR DE ARQUIVOS INICIADO
+[2025-10-09 16:20:00] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:20:00] [INFO ] Application started. Hosting environment: Production; Content root path: C:\AutoComput\OrganizadorArquivos\OrganizadorService\bin\Debug\net8.0\
+[2025-10-09 16:20:03] [INFO ] 🔍 Executando primeira organização...
+[2025-10-09 16:20:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:20:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:20:03
+[2025-10-09 16:20:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:21:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:21:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:21:03
+[2025-10-09 16:21:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:22:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:22:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:22:03
+[2025-10-09 16:22:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:23:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:23:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:23:03
+[2025-10-09 16:23:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:24:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:24:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:24:03
+[2025-10-09 16:24:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:25:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:25:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:25:03
+[2025-10-09 16:25:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:26:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:26:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:26:03
+[2025-10-09 16:26:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:27:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:27:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:27:03
+[2025-10-09 16:27:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:28:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:28:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:28:03
+[2025-10-09 16:28:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:29:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:29:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:29:03
+[2025-10-09 16:29:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:30:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:30:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:30:03
+[2025-10-09 16:30:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:31:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:31:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:31:03
+[2025-10-09 16:31:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:32:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:32:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:32:03
+[2025-10-09 16:32:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:33:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:33:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:33:03
+[2025-10-09 16:33:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:34:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:34:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:34:03
+[2025-10-09 16:34:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:35:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:35:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:35:03
+[2025-10-09 16:35:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:36:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:36:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:36:03
+[2025-10-09 16:36:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:37:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:37:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:37:03
+[2025-10-09 16:37:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:38:03] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:38:03] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:38:03
+[2025-10-09 16:38:03] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:39:04] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:39:04] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:39:04
+[2025-10-09 16:39:04] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:40:04] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:40:04] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:40:04
+[2025-10-09 16:40:04] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:41:04] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:41:04] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:41:04
+[2025-10-09 16:41:04] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:42:04] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:42:04] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:42:04
+[2025-10-09 16:42:04] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:43:04] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:43:04] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:43:04
+[2025-10-09 16:43:04] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:44:04] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:44:04] [INFO ] 🔄 Iniciando organização: 09/10/2025 16:44:04
+[2025-10-09 16:44:04] [INFO ] ℹ Nenhum arquivo encontrado para organizar
+[2025-10-09 16:44:46] [INFO ] Application is shutting down...
+[2025-10-09 16:44:46] [INFO ] 🛑 Encerrando serviço...
+[2025-10-09 16:44:46] [INFO ] ⏹ Operação cancelada - serviço sendo encerrado
+[2025-10-09 16:44:46] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[2025-10-09 16:44:46] [INFO ] 🛑 SERVIÇO ORGANIZADOR DE ARQUIVOS ENCERRADO
+[2025-10-09 16:44:46] [INFO ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

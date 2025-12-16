@@ -1,0 +1,31 @@
+{
+  "nomeDoServico": "Organizador de Arquivos",
+  "pastaAlvo": "C:\\Users\\senna\\Downloads",
+  "intervaloMinutos": 4,
+  "caminhosPersonalizados": {
+    "Imagens": "C:\\Users\\senna\\OneDrive\\Pictures",
+    "Documentos": "C:\\Users\\senna\\OneDrive\\Documents",
+    "Videos": "C:\\Users\\senna\\Videos",
+    "Audios": "C:\\Users\\senna\\Music",
+    "Compactados": "C:\\Domus C\\ArquivosCompactados",
+    "Executaveis": "C:\\Domus C\\Programas Instalados no pc",
+    "Outros": "C:\\Domus C\\Outros",
+    "Codigo": "C:\\Users\\senna\\Code", 
+    "3D": "C:\\Users\\senna\\3D Models",
+    "Ebooks": "C:\\Users\\senna\\Ebooks",
+    "Fontes": "C:\\Users\\senna\\Fonts",
+    "Torrents": "C:\\Users\\senna\\Torrents",
+    "legendas": "C:\\Users\\senna\\Legendas",
+    "Virtualizacao": "C:\\Users\\senna\\Virtual Machines"
+  },
+  "maxDegreeOfParallelism": 0,
+  "logDirectory": "C:\\Users\\senna\\AppData\\Local\\OrganizadorArquivos\\Logs",
+  "limparPastasVazias": false,
+  "verboseLogging": false,
+  "extensoesIgnoradas": [
+    ".tmp",
+    ".temp",
+    ".log",
+    ".db"
+  ]
+}

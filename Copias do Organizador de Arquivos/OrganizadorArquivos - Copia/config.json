@@ -1,0 +1,16 @@
+{
+  "NomeDoServico": "Organizador de Arquivos",
+  "Intervalo": 5000,
+  "PastaAlvo": "C:\\Users\\senna\\Downloads",
+  "IntervaloMinutos": 5,
+  "CaminhosPersonalizados": {
+    "Imagens": "C:\\Users\\senna\\OneDrive\\Pictures",
+    "Documentos": "C:\\Users\\senna\\OneDrive\\Documents",
+    "Videos": "C:\\Users\\senna\\Videos",
+    "Audios": "C:\\Users\\senna\\Music",
+    "Planilhas": "C:\\MeusArquivos\\Planilhas",
+    "Compactados": "C:\\Domus C\\ArquivosCompactados",
+    "Executaveis": "C:\\Domus C\\Programas Instalados no pc",
+    "Outros": "C:\\Domus C"
+  }
+}

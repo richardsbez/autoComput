@@ -1,0 +1,7 @@
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\win-x64\OrganizadorControl.csproj.AssemblyReference.cache
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\win-x64\OrganizadorControl.Form1.resources
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\win-x64\OrganizadorControl.csproj.GenerateResource.cache
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\win-x64\OrganizadorControl.GeneratedMSBuildEditorConfig.editorconfig
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\win-x64\OrganizadorControl.AssemblyInfoInputs.cache
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\win-x64\OrganizadorControl.AssemblyInfo.cs
+C:\AutoComput\OrganizadorArquivos\OrganizadorControl\obj\Debug\net8.0-windows\win-x64\OrganizadorControl.csproj.CoreCompileInputs.cache

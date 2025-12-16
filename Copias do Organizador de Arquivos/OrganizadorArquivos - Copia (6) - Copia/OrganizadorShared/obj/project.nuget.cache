@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "zzWV1oM0V84=",
+  "success": true,
+  "projectFilePath": "C:\\AutoComput\\OrganizadorArquivos\\OrganizadorShared\\OrganizadorShared.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\senna\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.1\\microsoft.extensions.dependencyinjection.abstractions.8.0.1.nupkg.sha512",
+    "C:\\Users\\senna\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.1\\microsoft.extensions.logging.abstractions.8.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
